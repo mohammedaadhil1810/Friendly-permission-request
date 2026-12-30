@@ -1,0 +1,16 @@
+name: friendly_permission_request
+description: Lesson 18 - camera permission asked only on tap, with allow, deny and permanently denied handling.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.7
+  permission_handler: ^11.3.1
+
+flutter:
+  uses-material-design: true
